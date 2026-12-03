@@ -12,7 +12,7 @@
 
 ---
 
-# 1. Installere Visual Studio Code og utvidelser
+# 1. Installere VSCODIUM og utvidelser
 
 Første steg er å installere VS Codium. Dette er som å installere de fleste andre programmer (har du allerede VS Codium kan du hoppe til steg 4):
 
@@ -67,7 +67,7 @@ Neste er å hente ned oppgavene:
    Open.
 9. Du skal nå komme inn i et VS Codium-vindu som inneholder filene til øvingsopplegget.
 10. Videre kan det hende at du må installere flere jupyter-utvidelser (extensions), en .NET SDK samt, en python kernel, samt selve python språket fra Microsoft Store. (En god regel her er å bare trykke ok og videre helt til alt fungerer)
-11. Når du klarer å trykke på play-knappen ved en kodeboks eller ctrl+enter mens du har markert en kodeboks og **får output under boksen** (Se bilde under) har du gjort alt riktig! Merk at det kommer opp en boks på toppen av skjermen din som sier at du må velge en "kernel". Her skal du velge "Python Environments" og den nyeste versjonen av Python du har installert. (Har du ikke Python som et valgalternativ må du passe på at du har [installert Python](https://www.python.org/))
+11. Når du klarer å trykke på play-knappen ved en kodeboks eller ctrl+enter mens du har markert en kodeboks og **får output under boksen** (Se bilde under) har du gjort alt riktig! Merk at det kommer opp en boks på toppen av skjermen din som sier at du må velge en "kernel". Her skal du velge "Python Environments" og den nyeste versjonen av Python du har installert. (Har du ikke Python som et valgalternativ må du passe på at du har installert Python fra [her](https://www.python.org/) eller gjennom Microsoft Store)
 12. Får du output fra kodeblokkene er alt satt opp riktig, og det er bare å sette i gang! :)
 
 Denne boksen kommer opp på toppen av skjermen din når du skal velge kernel:
