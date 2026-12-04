@@ -52,7 +52,7 @@ bruke Git selv akkurat nå, men for å laste ned oppgavene lokalt på datamaskin
 
 Neste er å hente ned oppgavene:
 
-1. Gå til https://github.com/jonp-h/KPR-intro-til-python
+1. Du skal ha fått en klasse og en oppgave på Classroom50. Gjennom dette systemet skal du ha fått et repository, dette repositoriet kan du åpne på github.com. Er du usikker spør du en lærer.
 2. På nettsiden du kommer inn på er det en grønn knapp der det står <> Code. Trykk
    på den og kopier lenken under Clone with HTTPS.
 3. Åpne VS Codium og pass på at ingen mapper er åpne (Trykk på File og Close Folder hvis
